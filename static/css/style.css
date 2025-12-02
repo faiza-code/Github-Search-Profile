@@ -1,0 +1,194 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Space Mono', monospace;
+    background-color: #F6F8FF;
+    color: #4B6A9B;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    display: flex;
+    width: 730px;
+    height: 69px;
+    background: #FEFEFE;
+    box-shadow: 0px 16px 30px -10px rgba(70, 96, 187, 0.198567);
+    border-radius: 15px;
+    justify-content: space-between;
+}
+.searchText {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-left: 1.5rem;
+    width: 80%;
+}
+
+.searchText .fa-magnifying-glass {
+    width: 20px;
+    height: 20px;
+}
+#searchInput {
+    width: 100%;
+    height: 40px;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    font-weight: 400;
+    color: #4B6A9B;
+}
+.searchbtn {
+    width: 100px;
+    height: 50px;
+    background-color: #0079FF;
+    border-radius: 10px;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-right: 20px;
+}
+
+.result{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 730px;
+    height: 510px;
+    background: #FEFEFE;
+    box-shadow: 0px 16px 30px -10px rgba(70, 96, 187, 0.198567);
+    border-radius: 15px;
+    padding: 2rem;
+    margin-top: 15px;
+}
+
+.githubHead .mainImg{
+    width: 117px;
+    height: 117px;
+    border-radius: 50%;
+    border: 1px solid black;
+    object-fit: contain;
+}
+
+.githubHead .mainImg img{
+    width: 117px;
+    height: 117px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-fit: contain;
+}
+.githubHead {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    justify-content: center;
+    width: 650px;
+    margin-bottom: 1.5rem;
+    
+}
+
+.githubInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 400px;
+    height: 100%;
+    font-size: 20px;
+    position: relative;
+}
+.githubUsre{
+    font-weight: 600;
+    font-size: 26px;
+    color: #2B3442;
+}
+.githubJoinedDate{
+    font-size: 15px;
+    color: #697C9A;
+    position: absolute;
+    top: 7px;
+    right: 0;
+}
+
+.gitUserName{
+    font-size: 16px;
+    color: #0079FF;
+    margin-top: -5px;
+
+}
+.gitUserName a{
+    text-decoration: none;
+    color:#697C9A;
+}
+
+.githubFact{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    width: 650px;
+}
+.githubBio{
+    width: 400px;
+    height: 25px;
+    font-size: 16px;
+    color: #4B6A9B;
+    margin-bottom: 30px;
+    position: absolute;
+    top: 350px;
+    right: 60vh;
+}
+.githubRepo{
+    width: 650px;
+    height: 80px;
+    background: #F6F8FF;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+.githubRepo div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+.githubRepo div .repoNum{
+    font-size: 20px;
+    font-weight: 700;
+    color: #2B3442;
+}
+.githubRepo div .repoText{
+    font-size: 14px;
+    color: #4B6A9B;
+}
+
+.githubLinks {
+    display: grid;
+    grid-template-columns: 240px 240px ;
+    grid-template-rows: repeat(2, 1fr);
+    gap: 1rem 2rem;
+    margin-top: 1.5rem;
+    margin-bottom: 3vh;
+    
+}
+.githubLinks div {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    
+}
