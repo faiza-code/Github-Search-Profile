@@ -134,23 +134,20 @@ body {
     text-decoration: none;
     color:#697C9A;
 }
-
+.githubBio{
+    width: 400px;
+    height: 25px;
+    font-size: 16px;
+    color: #4B6A9B;
+    margin-top: 10px;
+}
 .githubFact{
     display: flex;
     flex-direction: column;
     align-items: flex-end;
     width: 650px;
 }
-.githubBio{
-    width: 400px;
-    height: 25px;
-    font-size: 16px;
-    color: #4B6A9B;
-    margin-bottom: 30px;
-    position: absolute;
-    top: 350px;
-    right: 60vh;
-}
+
 .githubRepo{
     width: 650px;
     height: 80px;
