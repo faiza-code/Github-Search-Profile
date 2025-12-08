@@ -50,13 +50,10 @@ This project provides a clean UI and a fast user experience using the **GitHub A
 
 ---
 
-## 📸 Screenshots (Optional)
+## 📸 Screenshots 
 
-You can add screenshots later:
 
-```markdown
-![App Screenshot](./static/img/Screenshot 2025-12-02 231647.png)
-```
+<img src="https://i.postimg.cc/Z5GtLY7N/Github-Personal-Page.png" />
 
 ---
 
